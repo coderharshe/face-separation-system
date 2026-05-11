@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+.facedb/
+*.log
+*.mp4
+
+# Ignore folder contents but keep the folders
+exemplars/*
+input/*
+output/*
+
+# Keep folders themselves
+!exemplars/.gitkeep
+!input/.gitkeep
+!output/.gitkeep

@@ -1,0 +1,26 @@
+# ─── Face Clustering System — Dependencies ────────────────────────────────────
+#
+# Install inside your venv:
+#   pip install -r requirements.txt
+#
+# GPU users: replace `onnxruntime` with `onnxruntime-gpu`
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Core ML / face recognition
+insightface>=0.7.3          # RetinaFace detection + ArcFace R100 embedding
+onnxruntime>=1.16.3         # CPU inference backend for InsightFace models
+                            # ↑ replace with onnxruntime-gpu for CUDA support
+
+# Clustering
+scikit-learn>=1.3.0         # DBSCAN clustering
+
+# Image I/O
+opencv-python>=4.8.0        # Image loading & processing
+Pillow>=10.0.0              # PIL support (used by insightface internally)
+
+# Numerical
+numpy>=1.24.0
+
+# Progress & logging
+tqdm>=4.65.0                # Progress bars
+loguru>=0.7.0               # Structured, colourful logging
